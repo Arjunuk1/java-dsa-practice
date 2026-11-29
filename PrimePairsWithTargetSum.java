@@ -3,23 +3,31 @@ import java.util.Arrays;
 import java.util.List;
 
 public class PrimePairsWithTargetSum {
-    int N = 1000000;
-    int[] prime = new int[N];
-    public void sieve() {
+    private int[] prime;
+
+    private void sieve(int limit) {
+        prime = new int[limit + 1];
         Arrays.fill(prime, 1);
         prime[0] = 0;
-        prime[1] = 0;
-        for (int i = 2; i * i < N; i++) {
+        if (limit >= 1) {
+            prime[1] = 0;
+        }
+        for (int i = 2; i * i <= limit; i++) {
             if (prime[i] == 1) {
-                for (int j = i * i; j < N; j += i) {
+                for (int j = i * i; j <= limit; j += i) {
                     prime[j] = 0;
                 }
             }
         }
     }
+
     public List<List<Integer>> findPrimePairs(int n) {
-        sieve();
         List<List<Integer>> ans = new ArrayList<>();
+        if (n < 4) {
+            return ans;
+        }
+
+        sieve(n);
         int l = 2;
         int r = n - 1;
         while (l <= r) {
