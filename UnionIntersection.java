@@ -1,4 +1,4 @@
-import java.util.*;
+import java.util.TreeSet;
 
 public class UnionIntersection {
     
@@ -7,8 +7,8 @@ public class UnionIntersection {
         int a[] = {1,2,3,4,5};
         int b[] = {3,4,5,6,7};
 
-        HashSet<Integer> union = new HashSet<>();
-        HashSet<Integer> intersection = new HashSet<>();
+        TreeSet<Integer> union = new TreeSet<>();
+        TreeSet<Integer> intersection = new TreeSet<>();
         
         for(int x : a){
             union.add(x);
@@ -21,7 +21,7 @@ public class UnionIntersection {
             }
         }
 
-        System.out.print(union);
-        System.out.print(intersection);
+        System.out.println("Union: " + union);
+        System.out.println("Intersection: " + intersection);
     }
 }
