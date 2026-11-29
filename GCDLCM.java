@@ -6,16 +6,16 @@ public class GCDLCM {
             int a = scn.nextInt();
             int b = scn.nextInt();
 
-            int x = a;
-            int y = b;
+            long x = Math.abs((long) a);
+            long y = Math.abs((long) b);
 
             while (y != 0) {
-                int temp = y;
+                long temp = y;
                 y = x % y;
                 x = temp;
             }
-            int gcd = x;
-            int lcm = (a * b) / gcd;
+            long gcd = x;
+            long lcm = gcd == 0 ? 0 : Math.abs(((long) a / gcd) * b);
 
             System.out.println(gcd);
             System.out.println(lcm);
