@@ -7,7 +7,7 @@ public class SecondLargest {
     public static int secondLargestNumber(int[] arr) {
         final HashSet<Integer> set = new HashSet<>();
         
-        for(int num : arr){
+        for (int num : arr) {
             set.add(num);
         }
 
@@ -18,7 +18,7 @@ public class SecondLargest {
         final int[] arr2 = new int[set.size()];
         int i = 0;
 
-        for(int num : set){
+        for (int num : set) {
             arr2[i++] = num;
         }
         Arrays.sort(arr2);
