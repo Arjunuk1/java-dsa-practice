@@ -1,12 +1,14 @@
-import java.util.*;
+import java.util.LinkedHashSet;
+import java.util.Scanner;
 
 public class RemoveDuplicateCharacters {
     
     public static void main(String[] args) {
         
-        Scanner scn = new Scanner(System.in);
-
-        String str = scn.hasNextLine() ? scn.nextLine() : "";
+        String str;
+        try (Scanner scn = new Scanner(System.in)) {
+            str = scn.hasNextLine() ? scn.nextLine() : "";
+        }
 
         LinkedHashSet<Character> set = new LinkedHashSet<>();
 
