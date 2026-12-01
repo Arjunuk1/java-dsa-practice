@@ -1,16 +1,20 @@
-import java.util.*;
+import java.util.Scanner;
 
 public class largestValue {
     
     public static void main(String[] args) {
-        Scanner scn = new Scanner(System.in);
-        int n = scn.nextInt();
-        int arr[] = new int[n];
-        for(int i = 0;i<n;i++){
-            arr[i] = scn.nextInt();
-        }
+        try (Scanner scn = new Scanner(System.in)) {
+            int n = scn.nextInt();
+            if (n <= 0) {
+                throw new IllegalArgumentException("At least one number is required");
+            }
 
-        Arrays.sort(arr);
-        System.out.println(arr[n-1]);
+            int largest = Integer.MIN_VALUE;
+            for(int i = 0;i<n;i++){
+                largest = Math.max(largest, scn.nextInt());
+            }
+
+            System.out.println(largest);
+        }
     }
 }
