@@ -9,14 +9,15 @@ class InvalidAgeException extends Exception{
 public class VotingException {
     
     public static void main(String[] args) {
-        Scanner scn = new Scanner(System.in);
-        int age = scn.nextInt();
-        try{
-            if(age < 18){
-                throw new InvalidAgeException("Invalid Age");
+        try (Scanner scn = new Scanner(System.in)) {
+            int age = scn.nextInt();
+            try{
+                if(age < 18){
+                    throw new InvalidAgeException("Invalid Age");
+                }
+            }catch(Exception e){
+                System.out.println(e.getMessage());
             }
-        }catch(Exception e){
-            System.out.println(e.getMessage());
         }
     }
 }
