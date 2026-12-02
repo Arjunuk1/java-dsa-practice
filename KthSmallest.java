@@ -5,17 +5,17 @@ public class KthSmallest {
 
     public static void main(String[] args) {
 
-        Scanner sc = new Scanner(System.in);
+        try (Scanner sc = new Scanner(System.in)) {
+            int arr[] = {7,4,9,2,1,5};
 
-        int arr[] = {7,4,9,2,1,5};
+            System.out.print("Enter K: ");
 
-        System.out.print("Enter K: ");
+            int k = sc.nextInt();
 
-        int k = sc.nextInt();
+            Arrays.sort(arr);
 
-        Arrays.sort(arr);
-
-        System.out.println(k + "th Smallest = " +  arr[k-1]);
+            System.out.println(k + "th Smallest = " +  arr[k-1]);
+        }
 
     }
 }
