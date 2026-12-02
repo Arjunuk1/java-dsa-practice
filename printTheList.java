@@ -30,34 +30,34 @@ public class printTheList {
     }
 
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        if (sc.hasNextInt()) {
-            int t = sc.nextInt();
-            printTheList obj = new printTheList();
-            
-            while (t-- > 0) {
-                int n = sc.nextInt();
-                Node head = null;
-                Node tail = null;
-                
-                for (int i = 0; i < n; i++) {
-                    int val = sc.nextInt();
-                    Node newNode = new Node(val);
-                    if (head == null) {
-                        head = newNode;
-                        tail = newNode;
-                    } else {
-                        tail.next = newNode;
-                        tail = newNode;
+        try (Scanner sc = new Scanner(System.in)) {
+            if (sc.hasNextInt()) {
+                int t = sc.nextInt();
+                printTheList obj = new printTheList();
+
+                while (t-- > 0) {
+                    int n = sc.nextInt();
+                    Node head = null;
+                    Node tail = null;
+
+                    for (int i = 0; i < n; i++) {
+                        int val = sc.nextInt();
+                        Node newNode = new Node(val);
+                        if (head == null) {
+                            head = newNode;
+                            tail = newNode;
+                        } else {
+                            tail.next = newNode;
+                            tail = newNode;
+                        }
                     }
+
+                    obj.forwardPrint(head);
+                    System.out.println();
+                    obj.backwardPrint(head);
+                    System.out.println();
                 }
-                
-                obj.forwardPrint(head);
-                System.out.println();
-                obj.backwardPrint(head);
-                System.out.println();
             }
         }
-        sc.close();
     }
 }
