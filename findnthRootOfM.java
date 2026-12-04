@@ -1,5 +1,6 @@
 public class findnthRootOfM {
         public int nthRoot(int n, int m) {
+        if (n <= 0) return -1;
         if (m == 0) return 0;
         int l = 1;
         int r = m;
