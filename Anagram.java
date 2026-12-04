@@ -46,6 +46,6 @@ public class Anagram {
     }
 
     private static String normalize(String value) {
-        return value.replaceAll("\\s+", "").toLowerCase(Locale.ROOT);
+        return value.replaceAll("(?U)\\s+", "").toLowerCase(Locale.ROOT);
     }
 }
