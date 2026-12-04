@@ -5,6 +5,10 @@ public class SecondLargest {
 
     /** Returns the second-largest distinct value in the input array. */
     public static int secondLargestNumber(int[] arr) {
+        if (arr == null) {
+            throw new IllegalArgumentException("Input array must not be null");
+        }
+
         final HashSet<Integer> set = new HashSet<>();
         
         for (int num : arr) {
