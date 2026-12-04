@@ -9,16 +9,20 @@ public class CountCharacters {
 
             int vowels = 0, consonants = 0, digits = 0, special = 0;
 
-            for (char ch : str.toCharArray()) {
-                if(Character.isLetter(ch)){
-                    ch = Character.toLowerCase(ch);
+            for (int i = 0; i < str.length();) {
+                final int codePoint = str.codePointAt(i);
+                i += Character.charCount(codePoint);
 
-                    if(ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u'){
+                if(Character.isLetter(codePoint)){
+                    final int lowerCaseCodePoint = Character.toLowerCase(codePoint);
+                    if(lowerCaseCodePoint == 'a' || lowerCaseCodePoint == 'e'
+                            || lowerCaseCodePoint == 'i' || lowerCaseCodePoint == 'o'
+                            || lowerCaseCodePoint == 'u'){
                         vowels++;
                     }else{
                         consonants++;
                     }
-                }else if(Character.isDigit(ch)){
+                }else if(Character.isDigit(codePoint)){
                     digits++;
                 }else{
                     special++;
