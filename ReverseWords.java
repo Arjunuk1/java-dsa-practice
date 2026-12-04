@@ -19,7 +19,7 @@ public class ReverseWords {
             return "";
         }
 
-        final String[] words = str.split("\\s+");
+        final String[] words = str.strip().split("(?U)\\s+");
         StringBuilder reversed = new StringBuilder(str.length());
         for (int i = words.length - 1; i >= 0; i--) {
             if (i < words.length - 1) {
