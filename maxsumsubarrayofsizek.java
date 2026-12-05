@@ -1,5 +1,9 @@
 public class maxsumsubarrayofsizek {
         public int maxSubarraySum(int[] arr, int k) {
+        if (arr == null || k <= 0 || k > arr.length) {
+            throw new IllegalArgumentException("Array must be non-null and k must be between 1 and its length");
+        }
+
         int i = 0;
         int j = 0;
         int sum = 0;
