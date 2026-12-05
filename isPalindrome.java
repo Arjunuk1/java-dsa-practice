@@ -9,7 +9,7 @@ public class isPalindrome {
 
         LinkedList<Integer> values = new LinkedList<>(list);
         while(values.size() > 1){
-            if(!values.pollFirst().equals(values.pollLast())){
+            if(!Objects.equals(values.pollFirst(), values.pollLast())){
                 return false;
             }
         }
