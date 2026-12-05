@@ -3,6 +3,9 @@ public class SimpleQueue {
     int rear, front, size;
 
     SimpleQueue(int size){
+        if (size <= 0) {
+            throw new IllegalArgumentException("Queue size must be positive");
+        }
         this.size = size;
         arr  =new int[size];
         front = -1;
