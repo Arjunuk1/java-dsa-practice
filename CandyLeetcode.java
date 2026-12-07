@@ -2,6 +2,10 @@ import java.util.Arrays;
 
 public class CandyLeetcode {
         public int candy(int[] ratings) {
+        if (ratings == null) {
+            throw new IllegalArgumentException("Ratings must not be null");
+        }
+
         int n = ratings.length;
         int[] candies = new int[n];
 
