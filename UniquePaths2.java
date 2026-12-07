@@ -14,8 +14,19 @@ public class UniquePaths2 {
     }
 
     public int uniquePathsWithObstacles(int[][] obstacleGrid) {
+        if (obstacleGrid == null || obstacleGrid.length == 0
+                || obstacleGrid[0] == null || obstacleGrid[0].length == 0) {
+            throw new IllegalArgumentException("Obstacle grid must not be empty");
+        }
+
         int m = obstacleGrid.length;
         int n = obstacleGrid[0].length;
+        for (int[] row : obstacleGrid) {
+            if (row == null || row.length != n) {
+                throw new IllegalArgumentException("Obstacle grid must be rectangular");
+            }
+        }
+
         int[][] dp = new int[m][n];
 
         for (int i = 0; i < m; i++) {
