@@ -2,6 +2,13 @@ import java.util.HashMap;
 
 public class MaxSumOfDistinctArr {
         public long maximumSubarraySum(int[] nums, int k) {
+        if (nums == null) {
+            throw new IllegalArgumentException("Input array must not be null");
+        }
+        if (k <= 0) {
+            throw new IllegalArgumentException("Window size must be positive");
+        }
+
         HashMap<Integer, Integer> map = new HashMap<>();
         int i = 0;
         int j = 0;
