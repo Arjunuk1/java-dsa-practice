@@ -6,6 +6,11 @@ public class MinimumPathSum {
                 throw new IllegalArgumentException("Grid must not be empty");
             }
             int m = grid.length, n = grid[0].length;
+            for (int[] row : grid) {
+                if (row == null || row.length != n) {
+                    throw new IllegalArgumentException("Grid must be rectangular");
+                }
+            }
         int dp[][] = new int[m][n];
         for(int i = 0;i<m;i++){
             Arrays.fill(dp[i], -1);
