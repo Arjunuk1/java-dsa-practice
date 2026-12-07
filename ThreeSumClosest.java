@@ -2,6 +2,9 @@ import java.util.Arrays;
 
 public class ThreeSumClosest {
         public int threeSumClosest(int[] nums, int target) {
+        if (nums == null || nums.length < 3) {
+            throw new IllegalArgumentException("At least three numbers are required");
+        }
 
         Arrays.sort(nums);
 
