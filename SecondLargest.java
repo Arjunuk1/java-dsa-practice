@@ -1,6 +1,3 @@
-import java.util.Arrays;
-import java.util.HashSet;
-
 public class SecondLargest {
 
     /** Returns the second-largest distinct value in the input array. */
@@ -9,24 +6,29 @@ public class SecondLargest {
             throw new IllegalArgumentException("Input array must not be null");
         }
 
-        final HashSet<Integer> set = new HashSet<>();
-        
+        int largest = 0;
+        int secondLargest = 0;
+        boolean hasLargest = false;
+        boolean hasSecondLargest = false;
+
         for (int num : arr) {
-            set.add(num);
+            if (!hasLargest || num > largest) {
+                if (hasLargest) {
+                    secondLargest = largest;
+                    hasSecondLargest = true;
+                }
+                largest = num;
+                hasLargest = true;
+            } else if (num < largest && (!hasSecondLargest || num > secondLargest)) {
+                secondLargest = num;
+                hasSecondLargest = true;
+            }
         }
 
-        if (set.size() < 2) {
+        if (!hasSecondLargest) {
             throw new IllegalArgumentException("At least two distinct numbers are required");
         }
 
-        final int[] arr2 = new int[set.size()];
-        int i = 0;
-
-        for (int num : set) {
-            arr2[i++] = num;
-        }
-        Arrays.sort(arr2);
-
-        return arr2[arr2.length - 2];
-    } 
+        return secondLargest;
+    }
 }
