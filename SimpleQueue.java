@@ -32,7 +32,12 @@ public class SimpleQueue {
             return;
         }
 
-        front++;
+        if (front == rear) {
+            front = -1;
+            rear = -1;
+        } else {
+            front++;
+        }
     }
 
     public void display(){
