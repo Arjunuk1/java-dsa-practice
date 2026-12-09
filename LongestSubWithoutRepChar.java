@@ -1,22 +1,22 @@
-import java.util.HashSet;
+import java.util.HashMap;
+import java.util.Map;
 
 public class LongestSubWithoutRepChar {
-        public int lengthOfLongestSubstring(String s) {
-        int i = 0;
-        int j = 0;
-        int ans = 0;
-        HashSet<Character> set = new HashSet<>();
-        while(j < s.length()) {
-            char ch = s.charAt(j);
-            if(!set.contains(ch)){
-                ans = Math.max(ans, j - i + 1);
-                set.add(ch);
-                j++;
-            }else {
-                set.remove(s.charAt(i));
-                i++;
+    public int lengthOfLongestSubstring(String s) {
+        int[] codePoints = s.codePoints().toArray();
+        Map<Integer, Integer> lastSeen = new HashMap<>();
+        int windowStart = 0;
+        int longest = 0;
+
+        for (int i = 0; i < codePoints.length; i++) {
+            Integer previousIndex = lastSeen.put(codePoints[i], i);
+            if (previousIndex != null && previousIndex >= windowStart) {
+                windowStart = previousIndex + 1;
             }
+
+            longest = Math.max(longest, i - windowStart + 1);
         }
-        return ans;
+
+        return longest;
     }
 }
