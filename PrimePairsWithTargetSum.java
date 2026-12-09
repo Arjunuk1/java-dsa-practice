@@ -3,22 +3,21 @@ import java.util.Arrays;
 import java.util.List;
 
 public class PrimePairsWithTargetSum {
-    private int[] prime;
-
-    private void sieve(int limit) {
-        prime = new int[limit + 1];
-        Arrays.fill(prime, 1);
-        prime[0] = 0;
+    private boolean[] sieve(int limit) {
+        boolean[] prime = new boolean[limit + 1];
+        Arrays.fill(prime, true);
+        prime[0] = false;
         if (limit >= 1) {
-            prime[1] = 0;
+            prime[1] = false;
         }
-        for (int i = 2; i * i <= limit; i++) {
-            if (prime[i] == 1) {
+        for (int i = 2; i <= limit / i; i++) {
+            if (prime[i]) {
                 for (int j = i * i; j <= limit; j += i) {
-                    prime[j] = 0;
+                    prime[j] = false;
                 }
             }
         }
+        return prime;
     }
 
     public List<List<Integer>> findPrimePairs(int n) {
@@ -27,15 +26,15 @@ public class PrimePairsWithTargetSum {
             return ans;
         }
 
-        sieve(n);
+        boolean[] prime = sieve(n);
         int l = 2;
         int r = n - 1;
         while (l <= r) {
-            if (prime[l] == 0) {
+            if (!prime[l]) {
                 l++;
                 continue;
             }
-            if (prime[r] == 0) {
+            if (!prime[r]) {
                 r--;
                 continue;
             }
