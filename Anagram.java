@@ -32,8 +32,8 @@ public class Anagram {
             return true;
         }
 
-        final char[] firstLetters = normalize(first).toCharArray();
-        final char[] secondLetters = normalize(second).toCharArray();
+        final int[] firstLetters = normalize(first).codePoints().toArray();
+        final int[] secondLetters = normalize(second).codePoints().toArray();
 
         if (firstLetters.length != secondLetters.length) {
             return false;
