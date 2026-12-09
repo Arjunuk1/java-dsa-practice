@@ -10,13 +10,12 @@ public class RemoveDuplicateCharacters {
             str = scn.hasNextLine() ? scn.nextLine() : "";
         }
 
-        LinkedHashSet<Character> set = new LinkedHashSet<>();
+        LinkedHashSet<Integer> set = new LinkedHashSet<>();
 
-        for(int i = 0;i<str.length();i++){
-            set.add(str.charAt(i));
+        str.codePoints().forEach(set::add);
+
+        for (int codePoint : set) {
+            System.out.print(Character.toChars(codePoint));
         }
-
-        for(char ch : set)
-            System.out.print(ch);
     }
 }
