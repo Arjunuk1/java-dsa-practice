@@ -7,11 +7,16 @@ public class CountCommasinRangeII {
         
         while (start <= n) {
             
-            long end = Math.min(n, start * 1000 - 1);
+            long end = start > Long.MAX_VALUE / 1000
+                    ? n
+                    : Math.min(n, start * 1000 - 1);
             
-            ans += (end - start + 1) * commas;
+            ans = Math.addExact(ans, Math.multiplyExact(end - start + 1, commas));
             
-            start *= 1000;
+            if (end == n) {
+                break;
+            }
+            start = end + 1;
             commas++;
         }
         
