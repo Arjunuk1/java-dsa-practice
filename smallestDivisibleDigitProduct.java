@@ -1,5 +1,9 @@
 public class smallestDivisibleDigitProduct {
         public int smallestNumber(int n, int t) {
+        if (n < 0 || t <= 0) {
+            throw new IllegalArgumentException("n must be non-negative and t must be positive");
+        }
+
         while (true) {
             int temp = n;
             int prod = 1;
@@ -13,6 +17,9 @@ public class smallestDivisibleDigitProduct {
                 return n;
             }
 
+            if (n == Integer.MAX_VALUE) {
+                throw new ArithmeticException("No result within the integer range");
+            }
             n++;
         }
     }
