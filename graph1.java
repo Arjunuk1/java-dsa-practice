@@ -22,4 +22,4 @@ public class graph1 {
             System.out.println(graph);
         }
     }
-}
+}                                                                                   
