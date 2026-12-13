@@ -7,9 +7,10 @@ public class isPalindrome {
             return false;
         }
 
-        LinkedList<Integer> values = new LinkedList<>(list);
-        while(values.size() > 1){
-            if(!Objects.equals(values.pollFirst(), values.pollLast())){
+        ListIterator<Integer> left = list.listIterator();
+        ListIterator<Integer> right = list.listIterator(list.size());
+        for (int i = 0; i < list.size() / 2; i++) {
+            if (!Objects.equals(left.next(), right.previous())) {
                 return false;
             }
         }
