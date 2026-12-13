@@ -1,5 +1,6 @@
 public class decimalToBinary {
 
+    /** Returns the binary digits of a non-negative number as an integer. */
     public int decimal(int n){
         if (n < 0) {
             throw new IllegalArgumentException("Number must be non-negative");
