@@ -1,7 +1,7 @@
 public class MInSIzeSubarraySum {
         public int minSubArrayLen(int target, int[] nums) {
         int i = 0, j = 0;
-        int sum = 0;
+        long sum = 0;
         int ans = Integer.MAX_VALUE;
         
         while (j < nums.length) {
