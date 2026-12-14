@@ -1,14 +1,15 @@
 # DSA DAILY PRACTICE
 Problems solved from platforms such as LeetCode, GFG, and NeetCode.
 
-Each Java file can be compiled and run independently:
+Java files can be compiled independently. Files with a `main` method can also be run:
 
 ```bash
 javac PerfectNumber.java
 java PerfectNumber
 ```
 
-Replace `PerfectNumber.java` with any solution file to try another problem.
+Replace `PerfectNumber.java` with another file that has a `main` method to try it.
+Solution files without a `main` method need a separate caller to run their methods.
 
 For example:
 
