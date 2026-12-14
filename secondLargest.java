@@ -5,11 +5,12 @@ public class secondLargest {
     static int getSecondLargest(int arr[]){
         int n = arr.length;
 
-        Arrays.sort(arr);
+        int[] sorted = Arrays.copyOf(arr, n);
+        Arrays.sort(sorted);
 
         for(int i = n - 2;i >= 0;i--){
-            if(arr[i] !=  arr[n-1]){
-                return arr[i];
+            if(sorted[i] != sorted[n-1]){
+                return sorted[i];
             }
         }
         return -1;
