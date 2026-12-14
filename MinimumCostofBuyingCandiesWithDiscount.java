@@ -2,14 +2,15 @@ import java.util.Arrays;
 
 public class MinimumCostofBuyingCandiesWithDiscount {
         public int minimumCost(int[] cost) {
-        Arrays.sort(cost);
+        int[] sortedCost = cost.clone();
+        Arrays.sort(sortedCost);
         int totalCost = 0;
-        int n = cost.length;
+        int n = sortedCost.length;
 
         for (int i = n - 1; i >= 0; i -= 3) {
-            totalCost += cost[i];
+            totalCost += sortedCost[i];
             if (i - 1 >= 0) {
-                totalCost += cost[i - 1];
+                totalCost += sortedCost[i - 1];
             }
         }
 
