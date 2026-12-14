@@ -1,10 +1,10 @@
 public class countInversion2 {
-    private int merge(int[] arr, int low, int mid, int high) {
+    private long merge(int[] arr, int low, int mid, int high) {
         int[] temp = new int[high - low + 1];
         int i = low;
         int j = mid + 1;
         int k = 0;
-        int count = 0;
+        long count = 0;
 
         while (i <= mid && j <= high) {
             if (arr[i] <= arr[j]) {
@@ -31,8 +31,8 @@ public class countInversion2 {
         return count;
     }
 
-    private int mergeSort(int[] arr, int low, int high) {
-        int count = 0;
+    private long mergeSort(int[] arr, int low, int high) {
+        long count = 0;
         if (low < high) {
             int mid = low + (high - low) / 2;
             count += mergeSort(arr, low, mid);
@@ -42,7 +42,7 @@ public class countInversion2 {
         return count;
     }
 
-    public int inversionCount(int arr[]) {
+    public long inversionCount(int arr[]) {
         return mergeSort(arr, 0, arr.length - 1);
     }
 }
