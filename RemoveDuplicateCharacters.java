@@ -17,5 +17,6 @@ public class RemoveDuplicateCharacters {
         for (int codePoint : set) {
             System.out.print(Character.toChars(codePoint));
         }
+        System.out.println();
     }
 }
