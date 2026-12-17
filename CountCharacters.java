@@ -13,18 +13,18 @@ public class CountCharacters {
                 final int codePoint = str.codePointAt(i);
                 i += Character.charCount(codePoint);
 
-                if(Character.isLetter(codePoint)){
+                if (Character.isLetter(codePoint)) {
                     final int lowerCaseCodePoint = Character.toLowerCase(codePoint);
                     if(lowerCaseCodePoint == 'a' || lowerCaseCodePoint == 'e'
                             || lowerCaseCodePoint == 'i' || lowerCaseCodePoint == 'o'
-                            || lowerCaseCodePoint == 'u'){
+                            || lowerCaseCodePoint == 'u') {
                         vowels++;
-                    }else{
+                    } else {
                         consonants++;
                     }
-                }else if(Character.isDigit(codePoint)){
+                } else if (Character.isDigit(codePoint)) {
                     digits++;
-                }else{
+                } else {
                     special++;
                 }
             }
