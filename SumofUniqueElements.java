@@ -2,6 +2,10 @@ import java.util.HashMap;
 
 public class SumofUniqueElements {
     public int sumOfUnique(int[] nums) {
+        if (nums == null) {
+            throw new IllegalArgumentException("nums must not be null");
+        }
+
         HashMap<Integer, Integer> map = new HashMap<>();
 
         for (int num : nums) {
