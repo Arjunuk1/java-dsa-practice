@@ -1,7 +1,15 @@
-import java.util.*;
+import java.util.HashSet;
+import java.util.Set;
 
 public class numberOfDuplicate {
-    static int numberduplicate(int[] arr, int n) {
+    /**
+     * Counts duplicate values among the first n array elements.
+     *
+     * @param arr array to inspect
+     * @param n number of elements to inspect
+     * @return number of repeated values beyond their first occurrence
+     */
+    public static int numberduplicate(int[] arr, int n) {
         if (arr == null || n < 0 || n > arr.length) {
             throw new IllegalArgumentException("Invalid array or length");
         }
