@@ -11,6 +11,10 @@ public class KthSmallest {
             System.out.print("Enter K: ");
 
             int k = sc.nextInt();
+            if (k < 1 || k > arr.length) {
+                System.out.println("K must be between 1 and " + arr.length);
+                return;
+            }
 
             Arrays.sort(arr);
 
