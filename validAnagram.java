@@ -6,8 +6,13 @@ public class validAnagram {
         int[] freq = new int[26];
 
         for (int i = 0; i < s.length(); i++) {
-            freq[s.charAt(i) - 'a']++; 
-            freq[t.charAt(i) - 'a']--; 
+            char first = s.charAt(i);
+            char second = t.charAt(i);
+            if (first < 'a' || first > 'z' || second < 'a' || second > 'z') {
+                return false;
+            }
+            freq[first - 'a']++;
+            freq[second - 'a']--;
         }        
         for (int count : freq) {
             if (count != 0) {
