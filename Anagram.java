@@ -22,7 +22,7 @@ public class Anagram {
     /**
      * Compares two strings while ignoring whitespace and letter case.
      *
-     * @return true when both strings contain the same letters
+     * @return true when both strings contain the same non-whitespace characters
      */
     public static boolean isAnagram(String first, String second) {
         if (first == null || second == null) {
