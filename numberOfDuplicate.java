@@ -11,8 +11,11 @@ public class numberOfDuplicate {
      * @throws IllegalArgumentException if the array is null or {@code n} is out of range
      */
     public static int numberduplicate(int[] arr, int n) {
-        if (arr == null || n < 0 || n > arr.length) {
-            throw new IllegalArgumentException("Invalid array or length");
+        if (arr == null) {
+            throw new IllegalArgumentException("Input array must not be null");
+        }
+        if (n < 0 || n > arr.length) {
+            throw new IllegalArgumentException("n must be between 0 and arr.length");
         }
 
         Set<Integer> seen = new HashSet<>();
