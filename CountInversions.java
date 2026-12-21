@@ -1,5 +1,9 @@
 public class CountInversions {
         public int inversionCount(int arr[]) {
+        if (arr == null) {
+            throw new IllegalArgumentException("Input array must not be null");
+        }
+
         int count = 0;
         int n = arr.length;
         
