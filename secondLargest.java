@@ -4,6 +4,9 @@ public class secondLargest {
 
     static int getSecondLargest(int arr[]){
         int n = arr.length;
+        if (n < 2) {
+            return -1;
+        }
 
         int[] sorted = Arrays.copyOf(arr, n);
         Arrays.sort(sorted);
