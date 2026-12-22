@@ -15,7 +15,7 @@ public class CountCharacters {
 
                 if (Character.isLetter(codePoint)) {
                     final int lowerCaseCodePoint = Character.toLowerCase(codePoint);
-                    if(lowerCaseCodePoint == 'a' || lowerCaseCodePoint == 'e'
+                    if (lowerCaseCodePoint == 'a' || lowerCaseCodePoint == 'e'
                             || lowerCaseCodePoint == 'i' || lowerCaseCodePoint == 'o'
                             || lowerCaseCodePoint == 'u') {
                         vowels++;
