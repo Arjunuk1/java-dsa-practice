@@ -5,6 +5,10 @@ public class SmallestIndexWithDigitSumEqualtoIndex {
      * @return the first matching index, or {@code -1} if none exists
      */
     public int smallestIndex(int[] nums) {
+        if (nums == null) {
+            throw new IllegalArgumentException("nums must not be null");
+        }
+
         for (int i = 0; i < nums.length; i++) {
             int sum = 0;
             int num = nums[i];
