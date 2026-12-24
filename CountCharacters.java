@@ -1,5 +1,6 @@
 import java.util.Scanner;
 
+/** Counts character categories by Unicode code point; only the five basic Latin vowels are vowels. */
 public class CountCharacters {
     
     public static void main(String[] args) {
