@@ -13,7 +13,12 @@ public class ReverseWords {
         }
     }
 
-    /** Returns the words in reverse order while normalizing whitespace. */
+    /**
+     * Returns the words in reverse order while normalizing whitespace.
+     *
+     * @param str input text; may be {@code null}
+     * @return reversed words separated by single spaces, or an empty string for null or blank input
+     */
     public static String reverseWords(String str) {
         if (str == null || str.isBlank()) {
             return "";
