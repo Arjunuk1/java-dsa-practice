@@ -1,6 +1,13 @@
 import java.util.HashMap;
 
 public class SumofUniqueElements {
+    /**
+     * Sums values that occur exactly once in the input.
+     *
+     * @param nums values to inspect
+     * @return the sum of values with a frequency of one
+     * @throws IllegalArgumentException if {@code nums} is null
+     */
     public int sumOfUnique(int[] nums) {
         if (nums == null) {
             throw new IllegalArgumentException("nums must not be null");
