@@ -9,6 +9,7 @@ public class numberOfDuplicate {
      * @param n number of elements to inspect, from zero through {@code arr.length}
      * @return number of repeated values beyond their first occurrence
      * @throws IllegalArgumentException if the array is null or {@code n} is out of range
+     * @implNote Runs in O(n) time and uses O(n) additional space.
      */
     public static int numberduplicate(int[] arr, int n) {
         if (arr == null) {
