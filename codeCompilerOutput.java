@@ -2,6 +2,10 @@ import java.util.*;
 
 public class codeCompilerOutput {
     
+    /**
+     * Checks whether parentheses, brackets, and braces are correctly matched.
+     * Characters other than these delimiters are ignored.
+     */
     public static boolean balanced(String str){
 
         Stack<Character> st = new Stack<>();
