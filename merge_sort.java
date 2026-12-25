@@ -2,6 +2,9 @@ import java.util.*;
 
 public class merge_sort
 {
+    /**
+     * Merges the sorted inclusive ranges {@code [s, mid]} and {@code [mid + 1, e]}.
+     */
     public static void merge(int arr[], int s, int mid, int e){
         ArrayList<Integer> ll = new ArrayList<Integer>();
         int l = s;
@@ -35,6 +38,9 @@ public class merge_sort
             arr[i] = ll.get(i-s);
         }
     } 
+    /**
+     * Sorts the inclusive range {@code [s, e]} in ascending order in place.
+     */
     public static void mergeSort(int arr[], int s, int e){
         if(s < e){
             int mid = s+(e-s)/2;
