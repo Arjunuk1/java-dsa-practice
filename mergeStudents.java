@@ -1,6 +1,13 @@
 import java.util.Scanner;
 
 public class mergeStudents {
+    /**
+     * Merges two descending-order arrays into a new descending-order array.
+     *
+     * @param a first array, sorted in descending order
+     * @param b second array, sorted in descending order
+     * @return a new array containing all elements from both inputs
+     */
     public static int[] mergeArrays(int a[], int b[]){
         int n = a.length;
         int m = b.length;
