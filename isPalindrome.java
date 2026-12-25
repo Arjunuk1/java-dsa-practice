@@ -2,6 +2,12 @@ import java.util.*;
 
 public class isPalindrome {
     
+    /**
+     * Checks whether the list reads the same from both ends without modifying it.
+     *
+     * @param list list to inspect
+     * @return {@code true} when the list is a palindrome; {@code false} for null
+     */
     public static boolean palindrome(LinkedList<Integer> list){
         if (list == null) {
             return false;
