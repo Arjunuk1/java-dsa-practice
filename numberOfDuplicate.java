@@ -3,6 +3,16 @@ import java.util.Set;
 
 public class numberOfDuplicate {
     /**
+     * Counts duplicate values across the entire array.
+     *
+     * @param arr array to inspect
+     * @return number of repeated values beyond their first occurrence
+     */
+    public static int numberduplicate(int[] arr) {
+        return arr == null ? numberduplicate(arr, 0) : numberduplicate(arr, arr.length);
+    }
+
+    /**
      * Counts duplicate values among the first n array elements.
      *
      * @param arr array to inspect
