@@ -1,4 +1,6 @@
 public class Fibonacci {
+    private static final int SEQUENCE_LENGTH = 12;
+
     /**
      * Returns the nth Fibonacci number, starting with fibo(0) = 0.
      *
@@ -27,9 +29,8 @@ public class Fibonacci {
 
     public static void main(String[] args) {
         final Fibonacci fibonacci = new Fibonacci();
-        final int n = 10;
         System.out.println("Fibonacci sequence:");
-        for (int i = 0; i < n; i++) {
+        for (int i = 0; i < SEQUENCE_LENGTH; i++) {
             System.out.println("F(" + i + ") = " + fibonacci.fibo(i));
         }
     }
