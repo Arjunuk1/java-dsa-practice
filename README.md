@@ -23,3 +23,5 @@ Generated `.class` files are ignored by Git, so they can be removed safely after
 Use `javac -d .` when compiling to keep generated classes organized by package.
 
 Use `javac -Xlint:all <FileName>.java` to check a practice file for compiler warnings.
+
+You can check the installed Java version with `java -version` and `javac -version`.
