@@ -2,6 +2,13 @@ import java.util.*;
 
 public class secondLargest {
 
+    /**
+     * Returns the second-largest distinct array value, or {@code -1} if none exists.
+     *
+     * @param arr values to inspect
+     * @return the second-largest distinct value, or {@code -1} when the array has fewer
+     *         than two distinct values
+     */
     static int getSecondLargest(int arr[]){
         int n = arr.length;
         if (n < 2) {
