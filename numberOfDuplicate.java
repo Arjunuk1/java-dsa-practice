@@ -7,6 +7,7 @@ public class numberOfDuplicate {
      *
      * @param arr array to inspect
      * @return number of repeated values beyond their first occurrence
+     * @throws IllegalArgumentException if the array is null
      */
     public static int numberduplicate(int[] arr) {
         return arr == null ? numberduplicate(arr, 0) : numberduplicate(arr, arr.length);
