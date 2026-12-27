@@ -1,4 +1,11 @@
 public class power {
+
+    /**
+     * Computes an integer base raised to a non-negative integer exponent.
+     *
+     * @throws IllegalArgumentException if {@code exp} is negative
+     * @throws ArithmeticException if the result overflows an {@code int}
+     */
     int power(int base, int exp) {
         if (exp < 0) {
             throw new IllegalArgumentException("Exponent must be non-negative");
