@@ -1,4 +1,11 @@
 public class maxConsecutivesOnes3 {
+        /**
+         * Finds the longest run of ones possible by flipping at most {@code k} zeroes.
+         *
+         * @param nums binary array to inspect
+         * @param k maximum number of zeroes that may be flipped
+         * @return length of the longest possible run
+         */
         public int longestOnes(int[] nums, int k) {
         int j = 0;
         int flipped = 0;
