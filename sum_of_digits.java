@@ -1,4 +1,10 @@
 public class sum_of_digits {
+    /**
+     * Sums the decimal digits of {@code n}, keeping the sign for negative inputs.
+     *
+     * @param n number whose digits are summed
+     * @return the signed sum of its decimal digits
+     */
     public int sum(int n){
         return sum((long) n);
     }
