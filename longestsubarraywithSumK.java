@@ -1,9 +1,14 @@
 import java.util.HashMap;
+import java.util.Map;
 
 public class longestsubarraywithSumK {
-        public int longestSubarray(int[] arr, int k) {
-        HashMap<Integer, Integer> map = new HashMap<>();
-        int sum = 0;
+    public int longestSubarray(int[] arr, int k) {
+        if (arr == null) {
+            throw new IllegalArgumentException("Input array must not be null");
+        }
+
+        Map<Long, Integer> map = new HashMap<>();
+        long sum = 0;
         int maxLen = 0;
         for (int i = 0; i < arr.length; i++) {
             sum += arr[i];
