@@ -10,7 +10,10 @@ public class numberOfDuplicate {
      * @throws IllegalArgumentException if the array is null
      */
     public static int numberduplicate(int[] arr) {
-        return arr == null ? numberduplicate(arr, 0) : numberduplicate(arr, arr.length);
+        if (arr == null) {
+            throw new IllegalArgumentException("Input array must not be null");
+        }
+        return numberduplicate(arr, arr.length);
     }
 
     /**
@@ -28,6 +31,9 @@ public class numberOfDuplicate {
         }
         if (n < 0 || n > arr.length) {
             throw new IllegalArgumentException("n must be between 0 and arr.length");
+        }
+        if (n == 0) {
+            return 0;
         }
 
         Set<Integer> seen = new HashSet<>();
