@@ -7,6 +7,7 @@ public class SumofUniqueElements {
      * @param nums values to inspect
      * @return the sum of values with a frequency of one
      * @throws IllegalArgumentException if {@code nums} is null
+     * @throws ArithmeticException if the sum overflows an {@code int}
      */
     public int sumOfUnique(int[] nums) {
         if (nums == null) {
@@ -23,7 +24,7 @@ public class SumofUniqueElements {
 
         for (int num : nums) {
             if (map.get(num) == 1) {
-                sum += num;
+                sum = Math.addExact(sum, num);
             }
         }
         return sum;
