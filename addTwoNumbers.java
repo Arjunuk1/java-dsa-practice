@@ -1,7 +1,12 @@
-import java.util.*;
-
 public class addTwoNumbers {
-        public ListNode addTwoNumberss(ListNode l1, ListNode l2) {
+    /**
+     * Adds two numbers represented by linked lists in reverse-digit order.
+     *
+     * @param l1 first number
+     * @param l2 second number
+     * @return the sum as a reverse-digit linked list
+     */
+    public ListNode addTwoNumberss(ListNode l1, ListNode l2) {
         ListNode dummy = new ListNode(0);
         ListNode current = dummy;
         
