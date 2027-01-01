@@ -8,6 +8,10 @@ public class PerfectNumber {
             System.out.print("Enter a positive integer: ");
 
             int n = sc.nextInt();
+            if (n <= 0) {
+                System.out.println("Please enter a positive integer");
+                return;
+            }
 
             if (isPerfectNumber(n)) {
                 System.out.println("Perfect Number");
