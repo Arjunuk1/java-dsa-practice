@@ -25,3 +25,5 @@ Use `javac -d .` when compiling to keep generated classes organized by package.
 Use `javac -Xlint:all <FileName>.java` to check a practice file for compiler warnings.
 
 You can check the installed Java version with `java -version` and `javac -version`.
+
+Keep generated `.class` files out of version control; Git ignores them via `.gitignore`.
