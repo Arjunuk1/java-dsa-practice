@@ -4,6 +4,7 @@ public class SecondLargest {
      * Returns the second-largest distinct value in the input array.
      *
      * @param arr array to inspect
+     * @return the second-largest distinct value
      * @throws IllegalArgumentException if the array is null or has fewer than two distinct values
      */
     public static int secondLargestNumber(int[] arr) {
