@@ -1,5 +1,3 @@
-import java.util.*;
-
 public class secondLargest {
 
     /**
@@ -10,20 +8,26 @@ public class secondLargest {
      *         than two distinct values
      */
     static int getSecondLargest(int arr[]){
-        int n = arr.length;
-        if (n < 2) {
-            return -1;
-        }
+        int largest = 0;
+        int secondLargest = 0;
+        boolean hasLargest = false;
+        boolean hasSecondLargest = false;
 
-        int[] sorted = Arrays.copyOf(arr, n);
-        Arrays.sort(sorted);
-
-        for(int i = n - 2;i >= 0;i--){
-            if(sorted[i] != sorted[n-1]){
-                return sorted[i];
+        for (int value : arr) {
+            if (!hasLargest || value > largest) {
+                if (hasLargest) {
+                    secondLargest = largest;
+                    hasSecondLargest = true;
+                }
+                largest = value;
+                hasLargest = true;
+            } else if (value < largest && (!hasSecondLargest || value > secondLargest)) {
+                secondLargest = value;
+                hasSecondLargest = true;
             }
         }
-        return -1;
+
+        return hasSecondLargest ? secondLargest : -1;
     }
     public static void main(String[] args) {
         int arr[] = {5, 6, 4, 9, 54, 20, 54};
